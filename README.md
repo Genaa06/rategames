@@ -1,41 +1,70 @@
-#  RateGames
+# RateGames 🎮
 
-## فكرة المشروع
+## About
 
-موقع بسيط لتقييم ومراجعة الألعاب، يعرض الألعاب مع متوسط تقييمها المحسوب من المراجعات، ويقدر أي زائر للموقع يفتح أي لعبة ويشوف كل المراجعات السابقة أو يضيف مراجعته الخاصة أو لعبة جديدة.
+RateGames is a simple web application for rating and reviewing games. It displays games with their average ratings calculated from user reviews.
 
-المشروع مبني بلغة **PHP** وقاعدة بيانات **MySQL**، وكل البيانات يتم تخزينها بشكل ديناميكي في قاعدة البيانات.
+Visitors can open any game to view previous reviews, add their own review, or add a new game.
 
-## متطلبات تشغيل الموقع
+The project is built using **PHP** and **MySQL**, with all data stored dynamically in the database.
 
-1. تحميل **XAMPP**
-2. جهاز متصل بالإنترنت
-3. محرر أكواد مثل **Visual Studio Code** (اختياري)
+## Features
 
-## طريقة التشغيل
+- View available games
+- View average game ratings
+- Read previous reviews
+- Add a new review
+- Add new games
+- Dynamic data stored in MySQL
 
-**1. تحميل ملفات المشروع:**  
-تحميل ملفات المشروع كاملة، ثم وضعها داخل مجلد **htdocs** الموجود داخل مجلد **XAMPP**.
+## Technologies
 
-**2. تشغيل XAMPP:**  
-فتح **XAMPP Control Panel** وتشغيل **Apache** و **MySQL** بالضغط على **Start** بجانب كل خدمة حتى تصبح باللون الأخضر.
+- PHP
+- MySQL
+- HTML
+- CSS
+- XAMPP
+- phpMyAdmin
 
-**3. استيراد قاعدة البيانات:**  
-بعد تشغيل MySQL، الضغط على **Admin** بجانب MySQL، وستفتح صفحة **phpMyAdmin**. من القائمة العلوية اختيار **Import**، ثم الضغط على **Choose File** واختيار ملف قاعدة البيانات الذي يحمل امتداد `.sql`، وبعد ذلك النزول إلى أسفل الصفحة والضغط على **Go**.
+## Requirements
 
-بعد الانتهاء ستظهر قاعدة البيانات باسم **reviews_db** وتحتوي على جدولين:
+- XAMPP
+- Internet connection
+- Visual Studio Code (optional)
+
+## How to Run
+
+### 1. Download the Project
+
+Download the project files and place them inside the `htdocs` folder in XAMPP.
+
+### 2. Start XAMPP
+
+Open **XAMPP Control Panel** and start:
+
+- Apache
+- MySQL
+
+### 3. Import the Database
+
+Open **phpMyAdmin** by clicking **Admin** next to MySQL.
+
+Select **Import**, choose the `.sql` database file, then click **Go**.
+
+The database is named:
+
+`reviews_db`
+
+It contains two tables:
+
 - `reviews`
 - `games`
 
-**4. تشغيل الموقع:**  
-بعد تشغيل **Apache** و **MySQL** والتأكد من وضع ملفات المشروع داخل مجلد ويكون بداخل مجلد **htdocs** الموجود عادة على القرص C ، يمكن فتح الموقع من المتصفح عن طريق:
+### 4. Run the Website
 
-`http://localhost/اسم الصفحة الرئيسية/اسم مجلد المشروع`
+Make sure Apache and MySQL are running, then open the project in your browser.
 
-مثال إذا كان اسم مجلد المشروع `rategame` وكانت الصفحة الرئيسية `index.php`:
+Example:
 
-`http://localhost/rategame/index.php`
-
-**⚠️ ملاحظة مهمة:**  
-يجب إبقاء **Apache** و **MySQL** قيد التشغيل أثناء تصفح الموقع، وعدم إغلاق **XAMPP Control Panel** أو إيقاف الخدمات أثناء استخدام الموقع.
-
+```text
+http://localhost/rategame/index.php
